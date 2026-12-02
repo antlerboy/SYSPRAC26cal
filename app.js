@@ -20,7 +20,7 @@ function eventDescription(event) {
   const parts = [];
   if (event.speakers) parts.push(event.speakers);
   if (event.description) parts.push(event.description);
-  parts.push(`Official programme (order may still change): ${META.officialSchedule}`);
+  parts.push(`Archived published programme (21–22 September 2026): ${META.officialSchedule}`);
   return parts.join("\n\n");
 }
 
