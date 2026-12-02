@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-02 20:53:58 UTC",
+  "source": "https://www.systemspractice.org/Schedule26",
+  "source_page_last_updated": "22 September 2026",
+  "linked_pdf": "https://www.systemspractice.org/sites/default/files/2026-09/Schedule%20draft%20v0.92%20A4.pdf",
+  "pdf_content_read": false,
+  "method": "Compared the real browser DOM of the official web programme, including workshop row spans, with all 92 displayed calendar-helper session titles. Web search cache still showed the earlier version; that cached page was not used for final changes.",
+  "changes": [
+    {
+      "id": "d1-1555-governance-review-inquiry",
+      "before": [
+        "2026-09-21",
+        "11:40",
+        "12:05"
+      ],
+      "after": [
+        "2026-09-21",
+        "12:05",
+        "12:30"
+      ],
+      "speaker": "Dave Hall"
+    },
+    {
+      "id": "d1-1555-cancer-systems-thinking",
+      "before": [
+        "2026-09-21",
+        "12:05",
+        "12:30"
+      ],
+      "after": [
+        "2026-09-21",
+        "11:40",
+        "12:05"
+      ],
+      "speaker": "Pauline Craig/Macmillan"
+    },
+    {
+      "withdrawn_id": "d1-w4-relational-place-based-public-services",
+      "replacement_id": "d1-w4-development-clinic",
+      "title": "Development clinic",
+      "speakers": "Not named in published programme",
+      "date": "2026-09-21",
+      "start": "13:45",
+      "end": "15:15",
+      "room": "LR4"
+    },
+    {
+      "withdrawn_id": "d2-w12-systemic-consulting",
+      "replacement_id": "d2-w12-systems-laws",
+      "title": "Systems Laws",
+      "speakers": "Carla Owen & Gavin Roberts",
+      "date": "2026-09-22",
+      "start": "13:00",
+      "end": "14:30",
+      "room": "LR1"
+    }
+  ],
+  "stable_id_policy": "All retained IDs unchanged. Withdrawn IDs stay resolvable through explanatory removedEvents records; replacement sessions have new distinct IDs.",
+  "limits": [
+    "Published programme is not proof of attendance or that every session ran.",
+    "Workshop ends follow official table row spans; dinner's 22:00 end remains a stated calendar assumption.",
+    "Repeated Break titles and incomplete arrival/end-time notation were excluded from automatic time-mismatch comparisons and checked by their grid position."
+  ]
+}
