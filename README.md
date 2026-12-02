@@ -1,10 +1,10 @@
 # SYSPRAC26 calendar helper
 
-Static calendar tools for SysPrac26, 21–22 September 2026 at Cranfield University.
+Static programme archive and historical calendar exports for SysPrac26, 21–22 September 2026 at Cranfield University. The conference has finished; exported calendar entries retain its original dates.
 
-The repo is designed for two uses:
+The archive retains the original two uses:
 
-1. a standalone programme builder, where attendees choose sessions and download one personal `.ics` calendar; and
+1. a standalone programme builder, where readers choose sessions and download one personal `.ics` calendar; and
 2. stable per-event calendar links that can be embedded directly on the SysPrac26 conference website.
 
 ## Live site
@@ -45,7 +45,7 @@ The same pattern works for every talk, workshop, panel, plenary, AGM, and dinner
 
 ## Programme data
 
-`data.js` contains the Schedule26 programme reviewed against the live official page on 18 September 2026, corresponding to `Schedule draft v0.83 A4`. The organisers describe the speakers and talks as final, while warning that their order may still change.
+`data.js` contains the published Schedule26 web table, updated 22 September 2026 and checked in a browser on 2 December 2026. The page links to `Schedule draft v0.92 A4.pdf`. The review used the readable official web table.
 
 `extras.js` contains small explicit additions that should not be confused with values printed on the source timetable. It currently adds the published 19:30 dinner with a calendar end time of 22:00, and the tiny bottom-right update dot.
 
@@ -94,3 +94,9 @@ Checked Schedule26 and the linked abstracts. Preserved existing session IDs, cor
 ## 18 September 2026 review
 
 Reconciled the accumulated schedule notices in issue #1 with the live official timetable. Moved eight sessions, added Nick Beech’s talk, updated five titles and three speaker lists, and removed the unlisted Helen Lavery session from calendar choices. Old links to that session show an explanation. All retained session IDs remain stable. The source hash and changes are recorded in `reviews/2026-09-18-schedule.json`. Workshop and dinner end-time assumptions remain visible.
+
+## 2 December 2026 archive reconciliation
+
+Compared all 92 displayed session titles with the official web table updated 22 September. Corrected the day-one Dave Hall and Pauline Craig/Macmillan times. Replaced the two withdrawn Benjamin Taylor conference workshops with the published Development clinic and Systems Laws sessions. No facilitator is invented for the clinic.
+
+All retained event IDs stay unchanged. The two withdrawn workshop IDs remain in `removedEvents` with an explanation, so old direct and embed links explain the change instead of offering the wrong session. The replacements have their own IDs. Workshop end-time and dinner end-time assumptions remain explicit. The review is recorded in `reviews/2026-12-02-final-programme.json`.
