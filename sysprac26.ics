@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sysprac26-conference@systemspractice.org
-DTSTAMP:20260830T180000Z
+DTSTAMP:20261202T000000Z
 SUMMARY:SysPrac26 – The Systems Thinking Practitioners Conference
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260923
 LOCATION:Cranfield University\, College Road\, Cranfield\, MK43 0AL\, United Kingdom
-DESCRIPTION:SysPrac26 – two days of systems thinking in practice at Cranfield University.\n\nOfficial programme: https://www.systemspractice.org/Schedule26
+DESCRIPTION:Archived published programme: SysPrac26 took place on 21–22 September 2026 at Cranfield University.\n\nOfficial programme: https://www.systemspractice.org/Schedule26
 URL:https://www.systemspractice.org/Schedule26
 END:VEVENT
 END:VCALENDAR
