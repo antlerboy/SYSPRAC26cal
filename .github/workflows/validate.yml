@@ -3,6 +3,7 @@ name: Validate calendar data
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -41,8 +42,11 @@ jobs:
               if (!(new Date(event.end) > new Date(event.start))) throw new Error(`${event.id}: end must be after start`);
             }
           }
-          for (const required of ['conference', 'd1-w4-relational-place-based-public-services', 'd2-w12-systemic-consulting']) {
+          for (const required of ['conference', 'd1-w4-development-clinic', 'd2-w12-systems-laws']) {
             if (!ids.includes(required)) throw new Error(`Required stable ID missing: ${required}`);
+          }
+          for (const legacy of ['d1-w4-relational-place-based-public-services', 'd2-w12-systemic-consulting']) {
+            if (ids.includes(legacy) || !data.removedEvents?.[legacy]) throw new Error(`Withdrawn session must retain an explanatory legacy link: ${legacy}`);
           }
           const extras = fs.readFileSync('extras.js', 'utf8');
           if (!extras.includes('"d1-dinner"') || !extras.includes('"19:30"') || !extras.includes('"22:00"')) {
